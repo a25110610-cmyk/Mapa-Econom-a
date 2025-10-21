@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f5e5ea643c569ceb003d7e9a8a637569 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f5e5ea643c569ceb003d7e9a8a637569" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f5e5ea643c569ceb003d7e9a8a637569 = L.map(
+                "map_f5e5ea643c569ceb003d7e9a8a637569",
+                {
+                    center: [23.6345, -102.5528],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_ea1a5c34a31af70f54752b55faa36a55 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_ea1a5c34a31af70f54752b55faa36a55.addTo(map_f5e5ea643c569ceb003d7e9a8a637569);
+        
+    
+            var marker_cluster_483e4e0d04f17a98ace7adc582776829 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_d1e776d2ba0aa321f06998098fd478d6 = L.marker(
+                [31.3322, -109.5486],
+                {
+}
+            ).addTo(marker_cluster_483e4e0d04f17a98ace7adc582776829);
+        
+    
+            var icon_93bb7356275b1ae1c0733bde3fdd77a2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e3a2ba084dcd69eb8a2d6785acb757f9 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_67dcf433f3ab38bb24f7a97d45236925 = $(`<div id="html_67dcf433f3ab38bb24f7a97d45236925" style="width: 100.0%; height: 100.0%;">     <div style='font-family: Arial; font-size: 13px'>         <b>Agua Prieta</b><br>         Estado: <b>Sonora</b><br>         Zona salarial: <b>Zona Libre Frontera Norte</b><br>         Salario mínimo: <b>$419.88</b><br>         Tienda de referencia: <b>Bodega Aurrera</b><br>         Ubicación tienda: <b>Carr. Inter Agua Prieta – Janos S/N</b>     </div>     </div>`)[0];
+                popup_e3a2ba084dcd69eb8a2d6785acb757f9.setContent(html_67dcf433f3ab38bb24f7a97d45236925);
+            
+        
+
+        marker_d1e776d2ba0aa321f06998098fd478d6.bindPopup(popup_e3a2ba084dcd69eb8a2d6785acb757f9)
+        ;
+
+        
+    
+    
+            marker_d1e776d2ba0aa321f06998098fd478d6.bindTooltip(
+                `<div>
+                     Agua Prieta
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d1e776d2ba0aa321f06998098fd478d6.setIcon(icon_93bb7356275b1ae1c0733bde3fdd77a2);
+            
+    
+            var marker_c6ca64da66cc6997ec7f9336a7d6b6e6 = L.marker(
+                [25.6866, -100.3161],
+                {
+}
+            ).addTo(marker_cluster_483e4e0d04f17a98ace7adc582776829);
+        
+    
+            var icon_faccb2c95c923f241775772f6826a675 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_95fb543019b20e3cf08de74451c12a42 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_fc4804d2fbf7311deb04416663609c94 = $(`<div id="html_fc4804d2fbf7311deb04416663609c94" style="width: 100.0%; height: 100.0%;">     <div style='font-family: Arial; font-size: 13px'>         <b>Monterrey</b><br>         Estado: <b>Nuevo León</b><br>         Zona salarial: <b>Zona Centro-Norte</b><br>         Salario mínimo: <b>$278.80</b><br>         Tienda de referencia: <b>Soriana</b><br>         Ubicación tienda: <b>Av. Miguel Alemán, Linda Vista</b>     </div>     </div>`)[0];
+                popup_95fb543019b20e3cf08de74451c12a42.setContent(html_fc4804d2fbf7311deb04416663609c94);
+            
+        
+
+        marker_c6ca64da66cc6997ec7f9336a7d6b6e6.bindPopup(popup_95fb543019b20e3cf08de74451c12a42)
+        ;
+
+        
+    
+    
+            marker_c6ca64da66cc6997ec7f9336a7d6b6e6.bindTooltip(
+                `<div>
+                     Monterrey
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c6ca64da66cc6997ec7f9336a7d6b6e6.setIcon(icon_faccb2c95c923f241775772f6826a675);
+            
+    
+            var marker_21cf28faa70e91c00d8b17ec654015a2 = L.marker(
+                [21.1361, -99.6086],
+                {
+}
+            ).addTo(marker_cluster_483e4e0d04f17a98ace7adc582776829);
+        
+    
+            var icon_72cdf6a7d633dc397a06565b7d701c72 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_22ba70e301dd7365942ac9055dd12fe6 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_24ae5c70543ee39f284e4442e8adaac7 = $(`<div id="html_24ae5c70543ee39f284e4442e8adaac7" style="width: 100.0%; height: 100.0%;">     <div style='font-family: Arial; font-size: 13px'>         <b>Pinal de Amoles</b><br>         Estado: <b>Querétaro</b><br>         Zona salarial: <b>Zona Centro</b><br>         Salario mínimo: <b>$278.80</b><br>         Tienda de referencia: <b>Tienda del Bienestar</b><br>         Ubicación tienda: <b>Delegación Escanelilla</b>     </div>     </div>`)[0];
+                popup_22ba70e301dd7365942ac9055dd12fe6.setContent(html_24ae5c70543ee39f284e4442e8adaac7);
+            
+        
+
+        marker_21cf28faa70e91c00d8b17ec654015a2.bindPopup(popup_22ba70e301dd7365942ac9055dd12fe6)
+        ;
+
+        
+    
+    
+            marker_21cf28faa70e91c00d8b17ec654015a2.bindTooltip(
+                `<div>
+                     Pinal de Amoles
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_21cf28faa70e91c00d8b17ec654015a2.setIcon(icon_72cdf6a7d633dc397a06565b7d701c72);
+            
+    
+            var marker_8820c6d6cb0c467bc4ca89e9d3a62850 = L.marker(
+                [16.8847, -92.2833],
+                {
+}
+            ).addTo(marker_cluster_483e4e0d04f17a98ace7adc582776829);
+        
+    
+            var icon_4421727ea55ac5ee8482ed8c0ad1fc20 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7c1d1bd3dd45971c7a35404080aa8660 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_378da897ae251578c61f80213b1fa918 = $(`<div id="html_378da897ae251578c61f80213b1fa918" style="width: 100.0%; height: 100.0%;">     <div style='font-family: Arial; font-size: 13px'>         <b>San Juan Cancuc</b><br>         Estado: <b>Chiapas</b><br>         Zona salarial: <b>Zona Sur</b><br>         Salario mínimo: <b>$278.80</b><br>         Tienda de referencia: <b>Mercado comunitario</b><br>         Ubicación tienda: <b>Plaza central</b>     </div>     </div>`)[0];
+                popup_7c1d1bd3dd45971c7a35404080aa8660.setContent(html_378da897ae251578c61f80213b1fa918);
+            
+        
+
+        marker_8820c6d6cb0c467bc4ca89e9d3a62850.bindPopup(popup_7c1d1bd3dd45971c7a35404080aa8660)
+        ;
+
+        
+    
+    
+            marker_8820c6d6cb0c467bc4ca89e9d3a62850.bindTooltip(
+                `<div>
+                     San Juan Cancuc
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8820c6d6cb0c467bc4ca89e9d3a62850.setIcon(icon_4421727ea55ac5ee8482ed8c0ad1fc20);
+            
+    
+            var marker_2c589dde095246d95751b5ffd472d232 = L.marker(
+                [21.5381, -105.2817],
+                {
+}
+            ).addTo(marker_cluster_483e4e0d04f17a98ace7adc582776829);
+        
+    
+            var icon_bc9c3f222f3713da52e2471f02306923 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6054040fb8fd1a72fe18785b20bee0ec = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_dd9fb2683f0520d20bacedae9e0f6c5c = $(`<div id="html_dd9fb2683f0520d20bacedae9e0f6c5c" style="width: 100.0%; height: 100.0%;">     <div style='font-family: Arial; font-size: 13px'>         <b>San Blas</b><br>         Estado: <b>Nayarit</b><br>         Zona salarial: <b>Zona Centro</b><br>         Salario mínimo: <b>$278.80</b><br>         Tienda de referencia: <b>Tienda del Bienestar</b><br>         Ubicación tienda: <b>Centro de San Blas</b>     </div>     </div>`)[0];
+                popup_6054040fb8fd1a72fe18785b20bee0ec.setContent(html_dd9fb2683f0520d20bacedae9e0f6c5c);
+            
+        
+
+        marker_2c589dde095246d95751b5ffd472d232.bindPopup(popup_6054040fb8fd1a72fe18785b20bee0ec)
+        ;
+
+        
+    
+    
+            marker_2c589dde095246d95751b5ffd472d232.bindTooltip(
+                `<div>
+                     San Blas
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2c589dde095246d95751b5ffd472d232.setIcon(icon_bc9c3f222f3713da52e2471f02306923);
+            
+    
+            marker_cluster_483e4e0d04f17a98ace7adc582776829.addTo(map_f5e5ea643c569ceb003d7e9a8a637569);
+        
+</script>
+</html>
